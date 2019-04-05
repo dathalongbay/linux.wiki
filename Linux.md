@@ -8,3 +8,7 @@
 ### Lệnh cài đặt phần mềm trong ubuntu
 ### sudo apt-get update
 ### sudo apt-get install vim
+### Lệnh cài đặt phần mềm trong centos
+### yum -y install vim-enhanced
+### yum -y install vim-enhanced
+
