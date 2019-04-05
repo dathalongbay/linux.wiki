@@ -5,3 +5,6 @@
 ### mkdir tạo thư mục mới
 ### touch tên_file tạo file mới 
 ### vi tên file chỉnh sửa file = vim trong linux 
+### Lệnh cài đặt phần mềm trong ubuntu
+### sudo apt-get update
+### sudo apt-get install vim
