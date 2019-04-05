@@ -12,4 +12,7 @@
 ### yum -y install vim-enhanced
 ### yum -y install vim-enhanced
 ### https://quantrimang.com/cac-lenh-shell-co-ban-trong-linux-35789
+### hướng dẫn sử dụng VIM
+### hướng dẫn sử dụng NANO editor
+
 
