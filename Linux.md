@@ -14,5 +14,6 @@
 ### https://quantrimang.com/cac-lenh-shell-co-ban-trong-linux-35789
 ### hướng dẫn sử dụng VIM
 ### hướng dẫn sử dụng NANO editor
+### https://crontab.guru/every-5-minutes
 
 
