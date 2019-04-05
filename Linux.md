@@ -11,4 +11,5 @@
 ### Lệnh cài đặt phần mềm trong centos
 ### yum -y install vim-enhanced
 ### yum -y install vim-enhanced
+### https://quantrimang.com/cac-lenh-shell-co-ban-trong-linux-35789
 
