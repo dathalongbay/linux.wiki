@@ -15,5 +15,6 @@
 ### hướng dẫn sử dụng VIM
 ### hướng dẫn sử dụng NANO editor
 ### https://crontab.guru/every-5-minutes
+### http://kvz.io/blog/2007/07/29/schedule-tasks-on-linux-using-crontab/
 
 
